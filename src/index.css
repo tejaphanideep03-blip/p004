@@ -1,0 +1,16 @@
+html, body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 10pt;
+    background: rgb(0, 0, 0);
+    color: white;
+}
+#root{
+  height: 100%;
+}
+
+:focus{   /* for removing outline on focus only for input text box */
+    outline: none;
+}
